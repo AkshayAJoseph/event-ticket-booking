@@ -3,8 +3,10 @@ from fastapi.middleware.cors import CORSMiddleware
 from sqlalchemy import text
 from sqlalchemy.orm import Session
 
+from app import models  # noqa: F401 - ensures SQLAlchemy models are registered
 from app.config import get_settings
 from app.database import get_db
+from app.routes.auth import router as auth_router
 
 
 def create_app() -> FastAPI:
@@ -24,6 +26,7 @@ def create_app() -> FastAPI:
         db.execute(text("SELECT 1"))
         return {"status": "ok", "database": "connected"}
 
+    app.include_router(auth_router)
     return app
 
 
