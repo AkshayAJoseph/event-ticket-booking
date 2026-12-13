@@ -7,6 +7,7 @@ from app import models  # noqa: F401 - ensures SQLAlchemy models are registered
 from app.config import get_settings
 from app.database import get_db
 from app.routes.auth import router as auth_router
+from app.routes.bookings import router as bookings_router
 from app.routes.events import router as events_router
 
 
@@ -29,6 +30,7 @@ def create_app() -> FastAPI:
 
     app.include_router(auth_router)
     app.include_router(events_router)
+    app.include_router(bookings_router)
     return app
 
 
