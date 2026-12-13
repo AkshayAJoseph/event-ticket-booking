@@ -4,8 +4,8 @@ A full-stack Event Ticket Booking System built with **FastAPI**, **PostgreSQL**,
 
 ## Live Demo
 
-- **Frontend (Cloudflare Pages):** https://<your-cloudflare-pages-url>.pages.dev
-- **Backend API & Swagger Docs (Render):** https://<your-render-service>.onrender.com/docs
+- **Frontend (Cloudflare Pages):** https://event-ticket-booking.akshayjoseph003.workers.dev/
+- **Backend API & Swagger Docs (Render):** https://ticketbook-api-du0r.onrender.com/docs
 - **Demo Admin Login:** `admin@ticketbook.com` / `AdminPassword123!`
 
 _(Note: The backend runs on Render's free tier, so the first request after inactivity may take ~30–50 seconds to wake up.)_
