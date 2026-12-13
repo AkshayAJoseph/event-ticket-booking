@@ -131,7 +131,7 @@ pytest -v --cov=app --cov-report=term-missing
 
 ![Login](docs/screenshots/login.png)
 
-![Register] (docs/screenshots/register.png)
+![Register](docs/screenshots/register.png)
 
 ### Events Dashboard & Search
 
