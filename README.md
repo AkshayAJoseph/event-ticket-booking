@@ -2,6 +2,14 @@
 
 A full-stack Event Ticket Booking System built with **FastAPI**, **PostgreSQL**, **React**, and **Tailwind CSS** using Test-Driven Development (TDD).
 
+## Live Demo
+
+- **Frontend (Cloudflare Pages):** https://<your-cloudflare-pages-url>.pages.dev
+- **Backend API & Swagger Docs (Render):** https://<your-render-service>.onrender.com/docs
+- **Demo Admin Login:** `admin@ticketbook.com` / `AdminPassword123!`
+
+_(Note: The backend runs on Render's free tier, so the first request after inactivity may take ~30–50 seconds to wake up.)_
+
 ## Features
 
 - **Authentication & RBAC:** User registration, login, bcrypt password hashing, JWT authentication, and Admin-only guards (initial Admin bootstrapped via seed script—no public admin self-registration).
