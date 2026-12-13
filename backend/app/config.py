@@ -9,7 +9,7 @@ class Settings(BaseSettings):
     jwt_algorithm: str = "HS256"
     jwt_expire_minutes: int = 60
     cors_origins: str = "http://localhost:5173"
-    admin_email: str = "admin@ticketbook.local"
+    admin_email: str = "admin@ticketbook.com"
     admin_password: str = "AdminPassword123!"
     admin_name: str = "System Admin"
 
